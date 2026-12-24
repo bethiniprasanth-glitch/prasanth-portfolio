@@ -7,3 +7,6 @@ img/hero-cutout.webp
 img/id-headshot.jpg
 img/id-photo.jpg
 img/portrait-mono.jpg
+
+.vercel
+.env*
