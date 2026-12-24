@@ -1,0 +1,9 @@
+.vercel/
+# Older pictures the page does not use
+portraits/
+Prasanth-ID-Card.png
+fonts/archivo.woff2
+img/hero-cutout.webp
+img/id-headshot.jpg
+img/id-photo.jpg
+img/portrait-mono.jpg
