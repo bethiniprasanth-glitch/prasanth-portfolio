@@ -96,7 +96,18 @@ h1 i{display:inline-block;font-style:normal;padding-right:.04em}
 .time li{position:relative;padding-bottom:2.2rem}
 .time li::before{content:"";position:absolute;z-index:1;left:calc(clamp(2rem,4vw,3.5rem)*-1 + .06rem);top:.48rem;width:.7rem;height:.7rem;border-radius:50%;background:var(--ink)}
 .time h3{font-size:clamp(1.3rem,1.9vw,1.75rem)}
-.path .cert{margin-top:2.5rem}.cert>h3{font-size:clamp(1.6rem,2.7vw,2.5rem);letter-spacing:-.045em;margin-bottom:1.4rem}
+.certs>h3{font-size:clamp(1.6rem,2.7vw,2.5rem);letter-spacing:-.045em;margin-bottom:1.4rem}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1.8rem,3vw,3rem) var(--gap)}
+.shot{display:block;overflow:hidden;border-radius:1rem;border:1px solid var(--line);background:var(--mist)}
+.shot img{width:100%;aspect-ratio:1.414;object-fit:cover;transition:transform .9s var(--out)}
+.shot:hover img{transform:scale(1.04)}
+.shots h4{font-size:1.15rem;font-weight:600;line-height:1.25;letter-spacing:-.02em;margin:1rem 0 .2rem}
+.also{margin:1.8rem 0 clamp(3rem,5vw,4.5rem);color:var(--soft)}
+.big{margin:auto;padding:0;border:0;background:none;max-width:none;overflow:visible}
+.big::backdrop{background:#101010e0}
+.big img{width:auto;max-width:94vw;max-height:82vh;border-radius:.75rem}
+.big form{display:flex;justify-content:flex-end;margin-bottom:.8rem}.big .btn{font:inherit;font-weight:550;cursor:pointer;background:#fff;color:var(--ink);border-color:#fff}.big .btn:hover{background:var(--sun);border-color:var(--sun)}
+@media (max-width:900px){.shots{grid-template-columns:1fr 1fr}}@media (max-width:480px){.shots{grid-template-columns:1fr}}
 
 footer{margin-top:var(--space);padding-block:clamp(4.5rem,8vw,8rem);background:#101010;color:#fff;align-items:center;row-gap:3rem}
 footer :focus-visible{outline-color:var(--sun)}
@@ -212,11 +223,20 @@ a:hover .roll b,a:focus-visible .roll b{transform:translateY(-100%)}
 </section>
 
 <section class="path grid">
- <div class="side"><h2>Education and <em>certificates.</em></h2></div>
+ <div class="side"><h2>My <em>education.</em></h2></div>
  <div class="wide">
   <ol class="time"><li><h3>B.Tech, Computer Science and Data Science</h3><p class="note">TKR College of Engineering and Technology, 2022 to 2026. CGPA 6.97</p></li><li><h3>Intermediate</h3><p class="note">90.09%</p></li><li><h3>SSC</h3><p class="note">10.0 GPA</p></li></ol>
-  <div class="cert"><h3>Certificates</h3><ul class="rows"><li><h3>Introduction to Data Analytics</h3><p class="note">Simplilearn SkillUp, August 2026</p></li><li><h3>Introduction to Data Science</h3><p class="note">Simplilearn SkillUp, August 2026</p></li><li><h3><a href="https://www.credly.com/badges/a34134cf-28f0-416e-bbc4-9fd2760e64e6">Getting Started with Artificial Intelligence</a></h3><p class="note">IBM SkillsBuild, February 2025</p></li><li><h3>Fundamentals of DevOps on AWS</h3><p class="note">Simplilearn SkillUp</p></li><li><h3>Career Management Essentials</h3></li></ul></div>
  </div>
+</section>
+
+<section class="certs" id="certificates">
+ <h2 class="top">All my <em>certificates.</em></h2>
+ <h3>Courses</h3>
+ <ul class="shots"><li><a class="shot" href="certificates/data-analytics.webp"><img src="certificates/data-analytics-small.webp" width="720" height="509" loading="lazy" alt="Introduction to Data Analytics certificate"></a><h4>Introduction to Data Analytics</h4><p class="note">Simplilearn SkillUp, August 2026</p></li><li><a class="shot" href="certificates/data-science.webp"><img src="certificates/data-science-small.webp" width="720" height="509" loading="lazy" alt="Introduction to Data Science certificate"></a><h4>Introduction to Data Science</h4><p class="note">Simplilearn SkillUp, August 2026</p></li><li><a class="shot" href="certificates/ibm-ai.webp"><img src="certificates/ibm-ai-small.webp" width="720" height="509" loading="lazy" alt="Getting Started with Artificial Intelligence certificate"></a><h4>Getting Started with Artificial Intelligence</h4><p class="note">IBM SkillsBuild, February 2025. <a href="https://www.credly.com/badges/a34134cf-28f0-416e-bbc4-9fd2760e64e6">Verify on Credly</a></p></li></ul>
+ <p class="also">Also completed: Fundamentals of DevOps on AWS (Simplilearn SkillUp) and Career Management Essentials.</p>
+ <h3>Kabaddi</h3>
+ <ul class="shots"><li><a class="shot" href="certificates/ultimate-sports-clash-2025.webp"><img src="certificates/ultimate-sports-clash-2025-small.webp" width="720" height="509" loading="lazy" alt="The Ultimate Sports Clash certificate"></a><h4>The Ultimate Sports Clash</h4><p class="note">Winner, March 2025</p></li><li><a class="shot" href="certificates/fusion-2025.webp"><img src="certificates/fusion-2025-small.webp" width="720" height="509" loading="lazy" alt="FUSION 2025 certificate"></a><h4>FUSION 2025</h4><p class="note">Winner, February to March 2025</p></li><li><a class="shot" href="certificates/vignan-zonals-2023.webp"><img src="certificates/vignan-zonals-2023-small.webp" width="720" height="509" loading="lazy" alt="Vignan Mahotsav Zonals certificate"></a><h4>Vignan Mahotsav Zonals</h4><p class="note">4th place, December 2023</p></li><li><a class="shot" href="certificates/aura-24.webp"><img src="certificates/aura-24-small.webp" width="720" height="509" loading="lazy" alt="AURA’24 certificate"></a><h4>AURA’24</h4><p class="note">Participant, November 2024</p></li><li><a class="shot" href="certificates/vignan-mahotsav-2024.webp"><img src="certificates/vignan-mahotsav-2024-small.webp" width="720" height="509" loading="lazy" alt="Vignan Mahotsav certificate"></a><h4>Vignan Mahotsav</h4><p class="note">Participant, February 2024</p></li><li><a class="shot" href="certificates/tejas-2k23.webp"><img src="certificates/tejas-2k23-small.webp" width="720" height="509" loading="lazy" alt="TEJAS 2K23 certificate"></a><h4>TEJAS 2K23</h4><p class="note">Participant, December 2023</p></li></ul>
+ <dialog class="big" aria-label="Certificate"><form method="dialog"><button class="btn">Close</button></form><img alt=""></dialog>
 </section>
 </main>
 
@@ -235,6 +255,11 @@ const node=(tag,cls,text)=>Object.assign(document.createElement(tag),{className:
 $('[data-roll]').forEach(a=>{const t=a.textContent,r=node('span','roll','');r.ariaHidden='true';
  [...t].forEach((c,i)=>{const b=node('b','',c);b.dataset.c=c;b.style.setProperty('--i',i);r.append(b)});
  a.replaceChildren(node('span','skip',t),r)});
+// Certificates open over the page. Without this script the links still open the picture.
+const big=$('.big')[0], pic=big.lastElementChild;
+$('.shot').forEach(a=>a.addEventListener('click',e=>{if(e.ctrlKey||e.metaKey||e.shiftKey)return;
+ e.preventDefault();pic.removeAttribute('src');pic.src=a.href;pic.alt=a.firstElementChild.alt;big.showModal()}));
+big.addEventListener('click',e=>{if(e.target===big)big.close()});
 if(!calm){
  $('h2').forEach(h=>{let i=0;h.ariaLabel=h.textContent;
   h.replaceChildren(...[...h.childNodes].flatMap(n=>n.textContent.split(/(\s+)/).filter(Boolean).map(t=>{if(!t.trim())return ' ';
